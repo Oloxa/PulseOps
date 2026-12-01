@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F2F5F0;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+}
+
+@keyframes packetFlow {
+  0% {
+    stroke-dashoffset: 48;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes packetFlowReverse {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 48;
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+}
+
+.animate-packet-flow {
+  stroke-dasharray: 6 6;
+  animation: packetFlow 1.2s linear infinite;
+}
+
+.animate-packet-flow-fast {
+  stroke-dasharray: 4 4;
+  animation: packetFlow 0.6s linear infinite;
+}
+
+.animate-packet-flow-critical {
+  stroke-dasharray: 5 5;
+  animation: packetFlow 0.4s linear infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom subtle scrollbars for terminal and code panels */
+.custom-terminal-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-terminal-scrollbar::-webkit-scrollbar-track {
+  background: #081a15;
+}
+.custom-terminal-scrollbar::-webkit-scrollbar-thumb {
+  background: #1d4a3c;
+  border-radius: 3px;
+}
+.custom-terminal-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #10B981;
+}
+

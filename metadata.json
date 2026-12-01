@@ -1,0 +1,6 @@
+{
+  "name": "PulseOps",
+  "description": "DevOps Incident Command & Infrastructure Triage Workspace with real-time SVG topology, failure injection, log streaming, and SLA downtime loss calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
